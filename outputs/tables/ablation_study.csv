@@ -1,0 +1,7 @@
+Configuration,Val Macro F1,Change
+Full Model (Word+Char TF-IDF + Cleaning + Best CW),0.6094,0.0
+Without class weights,0.5877,-0.0217
+"Without char n-grams (Word (1,2) only)",0.5921,-0.0173
+"Word Unigrams only (1,1)",0.6044,-0.005
+Without text cleaning (Raw Data col),0.601,-0.0084
+Without sublinear TF scaling,0.605,-0.0044

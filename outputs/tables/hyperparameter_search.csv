@@ -1,0 +1,49 @@
+Model,ngram_range,alpha,val_macro_f1,val_accuracy,C,class_weight,features
+MultinomialNB (Word TF-IDF),"(1, 1)",0.05,0.5734,0.64,,,
+MultinomialNB (Word TF-IDF),"(1, 1)",0.1,0.5704,0.6385,,,
+MultinomialNB (Word TF-IDF),"(1, 1)",0.25,0.5593,0.6415,,,
+MultinomialNB (Word TF-IDF),"(1, 1)",0.5,0.5335,0.6377,,,
+MultinomialNB (Word TF-IDF),"(1, 1)",1.0,0.5003,0.6285,,,
+MultinomialNB (Word TF-IDF),"(1, 1)",2.0,0.4834,0.6269,,,
+MultinomialNB (Word TF-IDF),"(1, 2)",0.05,0.5674,0.6323,,,
+MultinomialNB (Word TF-IDF),"(1, 2)",0.1,0.5639,0.6369,,,
+MultinomialNB (Word TF-IDF),"(1, 2)",0.25,0.562,0.6477,,,
+MultinomialNB (Word TF-IDF),"(1, 2)",0.5,0.5337,0.6438,,,
+MultinomialNB (Word TF-IDF),"(1, 2)",1.0,0.4964,0.6323,,,
+MultinomialNB (Word TF-IDF),"(1, 2)",2.0,0.4788,0.6285,,,
+LogisticRegression (Word TF-IDF),"(1, 1)",,0.4691,0.6169,0.1,None,
+LogisticRegression (Word TF-IDF),"(1, 1)",,0.5962,0.6169,0.1,balanced,
+LogisticRegression (Word TF-IDF),"(1, 1)",,0.5596,0.6377,0.5,None,
+LogisticRegression (Word TF-IDF),"(1, 1)",,0.6044,0.6262,0.5,balanced,
+LogisticRegression (Word TF-IDF),"(1, 1)",,0.5739,0.6323,1.0,None,
+LogisticRegression (Word TF-IDF),"(1, 1)",,0.6035,0.6269,1.0,balanced,
+LogisticRegression (Word TF-IDF),"(1, 1)",,0.5772,0.6254,2.0,None,
+LogisticRegression (Word TF-IDF),"(1, 1)",,0.596,0.62,2.0,balanced,
+LogisticRegression (Word TF-IDF),"(1, 1)",,0.569,0.6115,5.0,None,
+LogisticRegression (Word TF-IDF),"(1, 1)",,0.5817,0.6077,5.0,balanced,
+LogisticRegression (Word TF-IDF),"(1, 2)",,0.4704,0.6215,0.1,None,
+LogisticRegression (Word TF-IDF),"(1, 2)",,0.5961,0.6223,0.1,balanced,
+LogisticRegression (Word TF-IDF),"(1, 2)",,0.5534,0.6431,0.5,None,
+LogisticRegression (Word TF-IDF),"(1, 2)",,0.5921,0.6215,0.5,balanced,
+LogisticRegression (Word TF-IDF),"(1, 2)",,0.5726,0.6385,1.0,None,
+LogisticRegression (Word TF-IDF),"(1, 2)",,0.5942,0.6231,1.0,balanced,
+LogisticRegression (Word TF-IDF),"(1, 2)",,0.5672,0.6254,2.0,None,
+LogisticRegression (Word TF-IDF),"(1, 2)",,0.59,0.6215,2.0,balanced,
+LogisticRegression (Word TF-IDF),"(1, 2)",,0.5584,0.61,5.0,None,
+LogisticRegression (Word TF-IDF),"(1, 2)",,0.5835,0.6177,5.0,balanced,
+LinearSVM (Word+Char TF-IDF),,,0.5804,0.6477,0.1,None,"word(1,2)+char(3,5)"
+LinearSVM (Word+Char TF-IDF),,,0.5813,0.6477,0.1,balanced,"word(1,2)+char(3,5)"
+LinearSVM (Word+Char TF-IDF),,,0.5939,0.6569,0.25,None,"word(1,2)+char(3,5)"
+LinearSVM (Word+Char TF-IDF),,,0.5945,0.6577,0.25,balanced,"word(1,2)+char(3,5)"
+LinearSVM (Word+Char TF-IDF),,,0.5751,0.6423,0.5,None,"word(1,2)+char(3,5)"
+LinearSVM (Word+Char TF-IDF),,,0.5716,0.64,0.5,balanced,"word(1,2)+char(3,5)"
+LinearSVM (Word+Char TF-IDF),,,0.5694,0.6377,1.0,None,"word(1,2)+char(3,5)"
+LinearSVM (Word+Char TF-IDF),,,0.5687,0.6377,1.0,balanced,"word(1,2)+char(3,5)"
+LogisticRegression (Word+Char TF-IDF),,,0.5877,0.6485,0.5,None,"word(1,2)+char(3,5)"
+LogisticRegression (Word+Char TF-IDF),,,0.6094,0.6323,0.5,balanced,"word(1,2)+char(3,5)"
+LogisticRegression (Word+Char TF-IDF),,,0.5852,0.64,1.0,None,"word(1,2)+char(3,5)"
+LogisticRegression (Word+Char TF-IDF),,,0.6016,0.6269,1.0,balanced,"word(1,2)+char(3,5)"
+LogisticRegression (Word+Char TF-IDF),,,0.594,0.6377,2.0,None,"word(1,2)+char(3,5)"
+LogisticRegression (Word+Char TF-IDF),,,0.5972,0.6262,2.0,balanced,"word(1,2)+char(3,5)"
+LogisticRegression (Word+Char TF-IDF),,,0.5937,0.6338,5.0,None,"word(1,2)+char(3,5)"
+LogisticRegression (Word+Char TF-IDF),,,0.5939,0.6254,5.0,balanced,"word(1,2)+char(3,5)"
