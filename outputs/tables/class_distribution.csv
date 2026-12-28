@@ -1,0 +1,4 @@
+Class,Train,Validation,Test,Total,Percentage
+Neutral,2894,354,361,3609,22.95
+Positive,5133,623,654,6410,40.76
+Negative,4548,590,571,5709,36.3

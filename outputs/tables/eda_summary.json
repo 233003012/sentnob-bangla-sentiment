@@ -1,0 +1,184 @@
+{
+  "total_samples": 15728,
+  "train_vocab_size_raw": 24819,
+  "train_total_tokens_raw": 192247,
+  "train_conflicting_label_texts": 118,
+  "cross_split_overlap": {
+    "train_val_overlap": 351,
+    "train_test_overlap": 361,
+    "val_test_overlap": 54
+  },
+  "splits": {
+    "Train": {
+      "split": "Train",
+      "rows": 12575,
+      "columns": [
+        "Data",
+        "Label"
+      ],
+      "dtypes": {
+        "Data": "str",
+        "Label": "int64"
+      },
+      "unique_labels": [
+        0,
+        1,
+        2
+      ],
+      "missing_text": 0,
+      "missing_label": 0,
+      "empty_text": 0,
+      "duplicate_rows_within_split": 430,
+      "duplicate_texts_within_split": 1340,
+      "class_counts": {
+        "Neutral": 2894,
+        "Positive": 5133,
+        "Negative": 4548
+      },
+      "class_pct": {
+        "Neutral": 23.01,
+        "Positive": 40.82,
+        "Negative": 36.17
+      },
+      "imbalance_ratio": 1.774,
+      "word_len": {
+        "min": 3,
+        "max": 93,
+        "mean": 15.29,
+        "median": 12.0,
+        "std": 9.93,
+        "p95": 37.0
+      },
+      "char_len": {
+        "min": 12,
+        "max": 372,
+        "mean": 79.51,
+        "median": 64.0,
+        "std": 51.34
+      },
+      "noise": {
+        "has_url": 0,
+        "has_html": 0,
+        "has_digits": 1166,
+        "has_english": 0,
+        "has_symbols_or_emoji": 873
+      }
+    },
+    "Val": {
+      "split": "Val",
+      "rows": 1567,
+      "columns": [
+        "Data",
+        "Label"
+      ],
+      "dtypes": {
+        "Data": "str",
+        "Label": "int64"
+      },
+      "unique_labels": [
+        0,
+        1,
+        2
+      ],
+      "missing_text": 0,
+      "missing_label": 0,
+      "empty_text": 0,
+      "duplicate_rows_within_split": 5,
+      "duplicate_texts_within_split": 10,
+      "class_counts": {
+        "Neutral": 354,
+        "Positive": 623,
+        "Negative": 590
+      },
+      "class_pct": {
+        "Neutral": 22.59,
+        "Positive": 39.76,
+        "Negative": 37.65
+      },
+      "imbalance_ratio": 1.76,
+      "word_len": {
+        "min": 2,
+        "max": 51,
+        "mean": 15.97,
+        "median": 13.0,
+        "std": 10.23,
+        "p95": 37.0
+      },
+      "char_len": {
+        "min": 12,
+        "max": 288,
+        "mean": 83.18,
+        "median": 67.0,
+        "std": 53.51
+      },
+      "noise": {
+        "has_url": 0,
+        "has_html": 0,
+        "has_digits": 141,
+        "has_english": 0,
+        "has_symbols_or_emoji": 106
+      }
+    },
+    "Test": {
+      "split": "Test",
+      "rows": 1586,
+      "columns": [
+        "Data",
+        "Label"
+      ],
+      "dtypes": {
+        "Data": "str",
+        "Label": "int64"
+      },
+      "unique_labels": [
+        0,
+        1,
+        2
+      ],
+      "missing_text": 0,
+      "missing_label": 0,
+      "empty_text": 0,
+      "duplicate_rows_within_split": 5,
+      "duplicate_texts_within_split": 17,
+      "class_counts": {
+        "Neutral": 361,
+        "Positive": 654,
+        "Negative": 571
+      },
+      "class_pct": {
+        "Neutral": 22.76,
+        "Positive": 41.24,
+        "Negative": 36.0
+      },
+      "imbalance_ratio": 1.812,
+      "word_len": {
+        "min": 3,
+        "max": 54,
+        "mean": 15.23,
+        "median": 12.0,
+        "std": 9.57,
+        "p95": 35.75
+      },
+      "char_len": {
+        "min": 16,
+        "max": 320,
+        "mean": 79.38,
+        "median": 65.0,
+        "std": 49.52
+      },
+      "noise": {
+        "has_url": 0,
+        "has_html": 0,
+        "has_digits": 158,
+        "has_english": 0,
+        "has_symbols_or_emoji": 114
+      }
+    }
+  },
+  "label_map": {
+    "0": "Neutral",
+    "1": "Positive",
+    "2": "Negative"
+  },
+  "plot_font": "Nirmala UI"
+}

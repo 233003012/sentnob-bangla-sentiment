@@ -1,0 +1,31 @@
+{
+  "raw_train": 12575,
+  "raw_val": 1567,
+  "raw_test": 1586,
+  "raw_total": 15728,
+  "random_state": 42,
+  "empty_after_clean": 5,
+  "conflicting_unique_texts_removed": 226,
+  "rows_removed_due_to_conflicts": 479,
+  "duplicate_rows_removed": 2243,
+  "clean_total": 13001,
+  "clean_train": 10400,
+  "clean_val": 1300,
+  "clean_test": 1301,
+  "clean_train_classes": {
+    "Neutral": 2447,
+    "Positive": 4345,
+    "Negative": 3608
+  },
+  "clean_val_classes": {
+    "Neutral": 306,
+    "Positive": 543,
+    "Negative": 451
+  },
+  "clean_test_classes": {
+    "Neutral": 306,
+    "Positive": 544,
+    "Negative": 451
+  },
+  "cross_split_overlap_after_cleaning": 0
+}
